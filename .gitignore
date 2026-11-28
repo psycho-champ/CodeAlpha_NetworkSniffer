@@ -1,0 +1,24 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Packet captures - do not publish network traffic
+captures/*.pcap
+captures/*.pcapng
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Backup files
+*_backup.py
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
