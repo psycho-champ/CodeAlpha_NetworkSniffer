@@ -48,7 +48,7 @@ CodeAlpha_NetworkSniffer/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/CodeAlpha_NetworkSniffer.git
+git clone https://github.com/psycho-champ/CodeAlpha_NetworkSniffer.git
 cd CodeAlpha_NetworkSniffer
 ```
 
